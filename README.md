@@ -80,20 +80,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=arwin-swapna&show_icons=true&theme=transparent&hide_border=true&title_color=2c5364&icon_color=2c5364&text_color=555555&bg_color=00000000&count_private=true" />
-  &nbsp;&nbsp;
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arwin-swapna&layout=compact&theme=transparent&hide_border=true&title_color=2c5364&text_color=555555&bg_color=00000000" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arwin-swapna&theme=transparent&hide_border=true&ring=2c5364&fire=203a43&currStreakLabel=2c5364&sideLabels=555555&dates=999999" />
-</div>
-
----
-
 ## 🎓 Background
 
 <table>
